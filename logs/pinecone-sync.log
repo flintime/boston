@@ -1,0 +1,334 @@
+
+[2025-03-06T19:31:03.546Z] SYNC SUCCESS
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T19:30:59.480Z
+========================================
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T19:31:03.531Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T19:42:08.408Z] SYNC SUCCESS
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T19:42:05.741Z
+========================================
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T19:42:08.393Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T19:44:41.525Z] SYNC SUCCESS (all businesses)
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T19:44:37.367Z
+========================================
+Syncing all businesses...
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T19:44:41.507Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T19:44:55.374Z] SYNC SUCCESS (business 67c550f9946155c8a1630886)
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T19:44:53.214Z
+========================================
+Syncing specific business: 67c550f9946155c8a1630886
+Syncing business 67c550f9946155c8a1630886 to Pinecone...
+Connected to MongoDB for RAG operations
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 to Pinecone with 11 documents
+Successfully synced business 67c550f9946155c8a1630886 with true documents
+========================================
+Pinecone Sync Completed - 2025-03-06T19:44:55.359Z
+Total businesses: 1
+Successfully synced: 1
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T19:49:51.854Z] SYNC SUCCESS (all businesses)
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T19:49:48.614Z
+========================================
+Syncing all businesses...
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T19:49:51.834Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T19:56:58.375Z] SYNC SUCCESS (all businesses)
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T19:56:55.247Z
+========================================
+Syncing all businesses...
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T19:56:58.361Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T20:01:14.929Z] SYNC SUCCESS (all businesses)
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T20:01:09.755Z
+========================================
+Syncing all businesses...
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T20:01:14.914Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T20:03:02.687Z] SYNC SUCCESS (all businesses)
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T20:03:00.181Z
+========================================
+Syncing all businesses...
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T20:03:02.668Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T20:06:12.344Z] SYNC SUCCESS (all businesses)
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T20:06:09.867Z
+========================================
+Syncing all businesses...
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T20:06:12.322Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+
+
+[2025-03-06T20:08:05.360Z] SYNC SUCCESS (all businesses)
+Pinecone initialization:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+Pinecone client initialized successfully
+Environment check:
+- PINECONE_API_KEY: Set
+- PINECONE_INDEX: Set
+- USE_PINECONE_RAG: true
+========================================
+Pinecone Sync Started - 2025-03-06T20:07:59.727Z
+========================================
+Syncing all businesses...
+Starting full sync of all businesses to Pinecone...
+Connected to MongoDB for full sync
+Fetching businesses from MongoDB...
+Applying Pinecone hooks to Business model...
+Successfully applied Pinecone hooks to Business model
+Found 2 businesses to sync with Pinecone
+Syncing business 67c541edb2b47e807ccb5204 (Pro Plus Services)...
+Found 12 vectors to delete for business 67c541edb2b47e807ccb5204
+Deleted 12/12 RAG vectors for business 67c541edb2b47e807ccb5204 from Pinecone
+Indexed 4/4 documents for business 67c541edb2b47e807ccb5204 in Pinecone
+Successfully synced business 67c541edb2b47e807ccb5204 with 4 documents
+Syncing business 67c550f9946155c8a1630886 (Skill Pro Services)...
+Found 19 vectors to delete for business 67c550f9946155c8a1630886
+Deleted 19/19 RAG vectors for business 67c550f9946155c8a1630886 from Pinecone
+Indexed 11/11 documents for business 67c550f9946155c8a1630886 in Pinecone
+Successfully synced business 67c550f9946155c8a1630886 with 11 documents
+Sync complete. Results: 2 successful, 0 failed out of 2 total
+========================================
+Pinecone Sync Completed - 2025-03-06T20:08:05.330Z
+Total businesses: 2
+Successfully synced: 2
+Failed to sync: 0
+========================================
+

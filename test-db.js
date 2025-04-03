@@ -1,0 +1,1 @@
+const uri = 'mongodb+srv://doadmin:gWP0723V9Oj568LJ@flintime-44dbf222.mongo.ondigitalocean.com/admin?replicaSet=flintime&tls=true&authSource=admin'; require('mongoose').connect(uri).then(() => console.log('Connected successfully')).catch(err => console.error('Connection error:', err))

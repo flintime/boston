@@ -1,0 +1,17 @@
+[Unit]
+Description=MongoDB to Pinecone Sync Service
+After=network.target
+
+[Service]
+Type=simple
+User=nodejs
+WorkingDirectory=/path/to/your/app
+ExecStart=/usr/bin/node scripts/sync-stream.js
+Restart=always
+RestartSec=10
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=pinecone-sync
+
+[Install]
+WantedBy=multi-user.target 
